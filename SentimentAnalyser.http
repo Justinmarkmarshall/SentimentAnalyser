@@ -1,0 +1,6 @@
+@SentimentAnalyser_HostAddress = http://localhost:5186
+
+GET {{SentimentAnalyser_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
